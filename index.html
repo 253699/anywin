@@ -1,0 +1,355 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnyWin资源管理 - 让你的桌面像手机一样整洁好用</title>
+    <meta name="description" content="AnyWin资源管理是一款 Windows 桌面应用，统一管理本地文件、文件夹和应用程序，支持智能搜索、剪贴板管理、云备份、AI备注等功能。">
+    <meta name="keywords" content="AnyWin,资源管理,桌面管理,Windows,文件管理,应用管理,智能搜索,剪贴板管理,云备份,AI备注">
+    <meta name="author" content="253699">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="AnyWin资源管理 - 让你的桌面像手机一样整洁好用">
+    <meta property="og:description" content="统一管理本地文件、文件夹和应用程序，支持智能搜索、剪贴板管理、云备份等功能。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./icon.png">
+    <meta property="og:locale" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AnyWin资源管理 - 让你的桌面像手机一样整洁好用">
+    <meta name="twitter:description" content="统一管理本地文件、文件夹和应用程序，支持智能搜索、剪贴板管理、云备份等功能。">
+    <meta name="twitter:image" content="./icon.png">
+    <link rel="icon" type="image/png" href="./icon.png">
+    <link rel="apple-touch-icon" href="./icon.png">
+    <link rel="canonical" href="">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "AnyWin资源管理",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+        "description": "统一管理本地文件、文件夹和应用程序，支持智能搜索、剪贴板管理、云备份、AI备注等功能。",
+        "softwareVersion": "1.0.0",
+        "author": { "@type": "Person", "name": "253699" }
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%); }
+        .glass-card { background: rgba(255,255,255,0.9); backdrop-filter: blur(10px); border: 1px solid rgba(229,231,235,0.5); }
+        .screenshot-slide { display: none; animation: fadeIn 0.5s; }
+        .screenshot-slide.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0.8; transform: scale(0.99); } to { opacity: 1; transform: scale(1); } }
+        .timeline-line::before { content: ''; position: absolute; left: 19px; top: 0; bottom: 0; width: 2px; background: #e5e7eb; z-index: 0; }
+        .feature-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.08); }
+    </style>
+</head>
+<body class="text-gray-800 bg-gray-50">
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm" role="navigation" aria-label="主导航">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <img src="./icon.png" alt="AnyWin资源管理Logo" class="w-8 h-8 rounded-lg">
+                    <span class="font-bold text-xl tracking-wide text-gray-900">AnyWin资源管理</span>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="hover:text-blue-600 transition leading-[40px]">首页</a>
+                    <a href="#features" class="hover:text-blue-600 transition leading-[40px]">功能</a>
+                    <a href="#download" class="hover:text-blue-600 transition leading-[40px]">下载</a>
+                    <a href="#screenshots" class="hover:text-blue-600 transition leading-[40px]">预览</a>
+                    <a href="#platforms" class="hover:text-blue-600 transition leading-[40px]">社区</a>
+                    <a href="#changelog" class="hover:text-blue-600 transition leading-[40px]">日志</a>
+                    <a href="#contact" class="hover:text-blue-600 transition leading-[40px]">关于</a>
+                </div>
+                <div class="flex items-center gap-2 md:gap-3">
+                    <a href="https://qm.qq.com/q/hejEWuN9qo" target="_blank" rel="noopener noreferrer" class="flex bg-blue-500 text-white px-3 py-1.5 md:px-4 md:py-2 rounded-md hover:bg-blue-600 transition items-center gap-1 md:gap-2 text-xs md:text-sm font-medium">
+                        <i class="fab fa-qq" aria-hidden="true"></i> QQ群
+                    </a>
+                    <a href="https://github.com/253699" target="_blank" rel="noopener noreferrer" class="bg-gray-900 text-white px-3 py-1.5 md:px-4 md:py-2 rounded-md hover:bg-gray-700 transition flex items-center gap-1 md:gap-2 text-xs md:text-sm font-medium">
+                        <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+    <section id="home" class="relative pt-32 pb-20 overflow-hidden hero-gradient min-h-[600px] flex items-center">
+        <div class="max-w-7xl mx-auto px-4 w-full relative">
+            <article class="flex flex-col items-center text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">让你的桌面<span class="text-blue-600">像手机一样</span>整洁好用</h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-2xl">统一管理文件、文件夹和应用程序，智能搜索、剪贴板管理、云备份，一个应用搞定一切。</p>
+                <div class="flex gap-4 mb-8">
+                    <a href="#download" class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-full text-lg font-medium shadow-lg hover:shadow-blue-500/30 transition flex items-center gap-2"><i class="fas fa-download"></i> 立即下载</a>
+                    <a href="#features" class="bg-white border border-gray-300 hover:bg-gray-50 text-gray-700 px-8 py-3 rounded-full text-lg font-medium shadow-sm transition">了解更多</a>
+                </div>
+                <div class="flex items-center gap-3 bg-white/80 backdrop-blur-md px-6 py-3 rounded-2xl shadow-sm border border-blue-100">
+                    <div class="flex h-3 w-3 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span><span class="relative inline-flex rounded-full h-3 w-3 bg-blue-500"></span></div>
+                    <div class="flex items-baseline gap-2"><span class="text-gray-500 text-sm font-medium">当前版本:</span><span class="text-2xl font-bold font-mono text-gray-800 tracking-tight">v1.0.0</span></div>
+                </div>
+                <div class="flex flex-wrap justify-center gap-3 mt-8">
+                    <span class="bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full text-sm font-medium">免费使用</span>
+                    <span class="bg-green-100 text-green-700 px-4 py-1.5 rounded-full text-sm font-medium">Windows 10/11</span>
+                    <span class="bg-purple-100 text-purple-700 px-4 py-1.5 rounded-full text-sm font-medium">高性能快速搜索</span>
+                    <span class="bg-orange-100 text-orange-700 px-4 py-1.5 rounded-full text-sm font-medium">轻量低占用</span>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section id="features" class="py-20 bg-[#fdfcf8]">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="mb-12 text-center">
+                <h2 class="text-3xl font-bold text-gray-900">核心功能</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">一站式桌面资源管理解决方案，让你的 Windows 桌面焕然一新</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card bg-[#e0e8f0] rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm"><i class="fas fa-th-large text-xl text-blue-600" aria-hidden="true"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">统一资源管理</h3>
+                    <p class="text-gray-700 leading-relaxed">将文件、文件夹、应用程序统一管理，分类清晰，一目了然，告别杂乱的桌面。</p>
+                </div>
+                <div class="feature-card bg-[#e0f0e8] rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm"><i class="fas fa-search text-xl text-green-600" aria-hidden="true"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">智能全文搜索</h3>
+                    <p class="text-gray-700 leading-relaxed">全文搜索，支持拼音搜索、字段筛选，毫秒级定位你的资源。</p>
+                </div>
+                <div class="feature-card bg-[#f0e8e0] rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm"><i class="fas fa-clipboard text-xl text-orange-600" aria-hidden="true"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">剪贴板管理</h3>
+                    <p class="text-gray-700 leading-relaxed">自动记录复制历史，支持文本、图片，分类标签筛选，一键粘贴历史内容。</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+                <div class="feature-card bg-[#e8e0f0] rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm"><i class="fas fa-cloud text-xl text-purple-600" aria-hidden="true"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">云端备份</h3>
+                    <p class="text-gray-700 leading-relaxed">支持注册登录后将资源数据云端备份，换电脑也能一键恢复，数据永不丢失。</p>
+                </div>
+                <div class="feature-card bg-[#f0f0e0] rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm"><i class="fas fa-desktop text-xl text-yellow-600" aria-hidden="true"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">扫描已安装应用</h3>
+                    <p class="text-gray-700 leading-relaxed">自动扫描 Windows 注册表，发现已安装的应用程序，一键批量导入管理。</p>
+                </div>
+                <div class="feature-card bg-[#e0f0f0] rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm"><i class="fas fa-robot text-xl text-cyan-600" aria-hidden="true"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">AI 智能备注</h3>
+                    <p class="text-gray-700 leading-relaxed">接入 AI 大模型，自动为资源生成描述备注，让搜索更精准，管理更高效。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="download" class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="mb-8 text-center">
+                <h2 class="text-3xl font-bold text-gray-900 flex flex-col md:flex-row items-center justify-center gap-3">
+                    <span class="text-blue-600">最新版本: v1.0.0</span>
+                    <span class="text-sm bg-orange-100 text-orange-600 px-3 py-1 rounded-full font-normal text-base">推荐下载</span>
+                </h2>
+                <p class="text-gray-500 mt-2">支持 Windows 10/11 64位系统</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+                <a href="./AnyWin资源管理_1.0.0_x64-setup.exe" class="block p-6 bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl border border-blue-200 hover:shadow-lg hover:-translate-y-1 transition duration-300 text-center">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fab fa-windows text-3xl text-white"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">EXE 安装包</h3>
+                    <p class="text-gray-600 text-sm mb-4">双击即可安装，自动创建桌面快捷方式</p>
+                    <span class="inline-flex items-center gap-2 text-blue-600 font-medium"><i class="fas fa-download"></i> 下载 EXE</span>
+                </a>
+                <a href="#" class="block p-6 bg-gradient-to-br from-green-50 to-green-100 rounded-2xl border border-green-200 hover:shadow-lg hover:-translate-y-1 transition duration-300 text-center">
+                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-box text-3xl text-white"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">MSI 安装包</h3>
+                    <p class="text-gray-600 text-sm mb-4">展示不提供,统计使用便携版</p>
+                    <span class="inline-flex items-center gap-2 text-green-600 font-medium"><i class="fas fa-download"></i> 下载 MSI</span>
+                </a>
+                <a href="./AnyWin资源管理_1.0.0_便携版.zip" class="block p-6 bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl border border-purple-200 hover:shadow-lg hover:-translate-y-1 transition duration-300 text-center">
+                    <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-file-archive text-3xl text-white"></i></div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">ZIP 便携版</h3>
+                    <p class="text-gray-600 text-sm mb-4">解压即用，无需安装，推荐方式</p>
+                    <span class="inline-flex items-center gap-2 text-purple-600 font-medium"><i class="fas fa-download"></i> 下载 ZIP</span>
+                </a>
+            </div>
+            <div class="mt-8 bg-amber-50 border border-amber-200 rounded-2xl p-6">
+                <div class="flex items-start gap-4">
+                    <div class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center shrink-0"><i class="fas fa-exclamation-triangle text-amber-600" aria-hidden="true"></i></div>
+                    <div>
+                        <h4 class="font-bold text-gray-900 mb-2">运行环境提示</h4>
+                        <p class="text-gray-600 text-sm mb-3">本应用基于 WebView2 运行，需要系统安装 Microsoft Edge 浏览器。如果启动时出现白屏、闪退或显示异常，请尝试更新 Edge 浏览器到最新版本。</p>
+                        <div class="flex flex-wrap gap-3">
+                            <a href="https://www.microsoft.com/zh-cn/edge/download" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition"><i class="fab fa-edge" aria-hidden="true"></i> 下载 Microsoft Edge</a>
+                            <a href="https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-gray-100 hover:bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium transition"><i class="fas fa-download" aria-hidden="true"></i> 单独安装 WebView2</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="screenshots" class="py-20 bg-gray-900 text-white overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">界面预览</h2>
+                <p class="text-gray-400">简洁直观的操作界面，让资源管理变得简单</p>
+            </div>
+            <div class="relative bg-gray-800 rounded-xl shadow-2xl border border-gray-700 overflow-hidden">
+                <div class="h-10 bg-gray-700 flex items-center px-4 space-x-2 border-b border-gray-600" aria-hidden="true">
+                    <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                    <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                </div>
+                <div class="relative aspect-[16/9] bg-gray-100 group">
+                    <img src="./Preview1.png" alt="AnyWin资源管理主界面截图" class="screenshot-slide active w-full h-full object-cover" loading="lazy">
+                    <img src="./Preview2.png" alt="AnyWin资源管理功能截图" class="screenshot-slide w-full h-full object-cover" loading="lazy">
+                    <button onclick="changeScreenshot(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/70 transition opacity-0 group-hover:opacity-100" aria-label="上一张截图"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                    <button onclick="changeScreenshot(1)" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/70 transition opacity-0 group-hover:opacity-100" aria-label="下一张截图"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2" role="tablist" aria-label="截图导航">
+                        <span class="dot w-2 h-2 bg-white rounded-full opacity-100 cursor-pointer" onclick="goToScreenshot(0)" role="tab" aria-label="查看第1张截图"></span>
+                        <span class="dot w-2 h-2 bg-white/50 rounded-full cursor-pointer" onclick="goToScreenshot(1)" role="tab" aria-label="查看第2张截图"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4 text-gray-500 text-sm">点击箭头或圆点切换查看不同页面</div>
+        </div>
+    </section>
+    <section id="platforms" class="py-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="mb-10 text-center">
+                <h2 class="text-3xl font-bold text-gray-900">获取帮助与交流</h2>
+                <p class="text-gray-500 mt-2">加入社区获取最新资讯、技术支持和交流讨论</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-14 h-14 bg-blue-500 rounded-xl flex items-center justify-center"><i class="fab fa-qq text-3xl text-white"></i></div>
+                        <div><h3 class="text-xl font-bold text-gray-900">QQ 交流群</h3><p class="text-gray-500 text-sm">官方用户交流群</p></div>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl p-4 mb-4">
+                        <div class="flex items-center justify-between">
+                            <div><p class="text-sm text-gray-500">群号</p><p class="text-2xl font-bold text-gray-800 font-mono">1014229666</p></div>
+                            <a href="https://qm.qq.com/q/hejEWuN9qo" target="_blank" rel="noopener noreferrer" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg transition flex items-center gap-2"><i class="fab fa-qq" aria-hidden="true"></i> 加入群聊</a>
+                        </div>
+                    </div>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> 获取最新版本通知</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> 问题反馈与技术支持</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> 与其他用户交流经验</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> 参与功能建议与投票</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-14 h-14 bg-gray-800 rounded-xl flex items-center justify-center"><i class="fab fa-github text-3xl text-white" aria-hidden="true"></i></div>
+                        <div><h3 class="text-xl font-bold text-gray-900">GitHub</h3><p class="text-gray-500 text-sm">开源项目仓库</p></div>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl p-4 mb-4">
+                        <div class="flex items-center justify-between">
+                            <div><p class="text-sm text-gray-500">仓库地址</p><p class="text-lg font-medium text-gray-800">github.com/253699</p></div>
+                            <a href="https://github.com/253699" target="_blank" rel="noopener noreferrer" class="bg-gray-800 hover:bg-gray-700 text-white px-6 py-2 rounded-lg transition flex items-center gap-2"><i class="fab fa-github" aria-hidden="true"></i> 访问</a>
+                        </div>
+                    </div>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> 查看源代码</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> 提交 Issue 反馈</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> 参与项目开发</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check text-green-500" aria-hidden="true"></i> Star 支持项目</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl p-8 text-white">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="text-center md:text-left"><h3 class="text-2xl font-bold mb-2">遇到问题?</h3><p class="text-blue-100">加入QQ群即可获得快速响应的技术支持，群内有热心用户和开发者为您解答</p></div>
+                    <a href="https://qm.qq.com/q/hejEWuN9qo" target="_blank" rel="noopener noreferrer" class="bg-white text-blue-600 px-8 py-3 rounded-full font-medium hover:shadow-lg transition flex items-center gap-2 shrink-0"><i class="fab fa-qq" aria-hidden="true"></i> 立即加群</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="changelog" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">版本更新历史</h2>
+            <div class="relative timeline-line pl-10 space-y-12">
+                <div class="relative">
+                    <div class="absolute -left-[31px] bg-blue-500 h-6 w-6 rounded-full border-4 border-white shadow-sm z-10"></div>
+                    <div class="glass-card p-6 rounded-xl shadow-sm">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-gray-800">v1.0.0 <span class="text-sm font-normal text-white bg-blue-500 px-2 py-0.5 rounded ml-2">最新版本</span></h3>
+                            <span class="text-gray-500 text-sm">2026-03-16</span>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1">
+                            <li>首个公开版本发布</li>
+                            <li>支持文件、文件夹、应用程序统一管理</li>
+                            <li>全局搜索</li>
+                            <li>剪贴板历史管理（文本和图片）</li>
+                            <li>云端数据备份与恢复</li>
+                            <li>扫描 Windows 已安装应用并批量导入</li>
+                            <li>AI 智能备注功能</li>
+                            <li>深色/浅色主题切换</li>
+                            <li>开机自启动设置</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="relative"><div class="p-2 text-gray-500 hover:text-blue-600 cursor-pointer transition">更多版本敬请期待...</div></div>
+            </div>
+        </div>
+    </section>
+    </main>
+    <footer id="contact" class="bg-gray-900 text-gray-300 py-16 border-t border-gray-800" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-6">联系我们</h3>
+                <address class="space-y-4 not-italic">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center"><i class="fab fa-qq text-xl" aria-hidden="true"></i></div>
+                        <div><p class="text-sm text-gray-500">作者 QQ</p><p class="text-lg font-medium text-white">2536998407</p></div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center"><i class="fas fa-users text-xl" aria-hidden="true"></i></div>
+                        <div><p class="text-sm text-gray-500">QQ 交流群</p><p class="text-lg font-medium text-white">1014229666</p></div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center"><i class="fab fa-github text-xl" aria-hidden="true"></i></div>
+                        <div><p class="text-sm text-gray-500">GitHub</p><a href="https://github.com/253699" class="text-lg font-medium text-white hover:text-blue-400" rel="noopener noreferrer">github.com/253699</a></div>
+                    </div>
+                </address>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-2">支持作者 <i class="fas fa-heart text-red-500 animate-pulse" aria-hidden="true"></i></h3>
+                <p class="mb-6 text-gray-400">如果您觉得这个工具对您有帮助，欢迎赞助支持，您的支持是我前进的动力~</p>
+                <div class="flex gap-6">
+                    <figure class="text-center group">
+                        <div class="bg-white p-2 rounded-lg mb-2 opacity-80 group-hover:opacity-100 transition"><img src="./ZFB.jpg" alt="支付宝赞赏码" class="w-32 h-32" loading="lazy"></div>
+                        <figcaption class="text-sm text-blue-400">支付宝</figcaption>
+                    </figure>
+                    <figure class="text-center group">
+                        <div class="bg-white p-2 rounded-lg mb-2 opacity-80 group-hover:opacity-100 transition"><img src="./WX.jpg" alt="微信赞赏码" class="w-32 h-32" loading="lazy"></div>
+                        <figcaption class="text-sm text-green-400">微信支付</figcaption>
+                    </figure>
+                </div>
+                <p class="mt-6 text-gray-400 text-sm">声明：赞助为自愿赠与，无任何服务/回报承诺</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-16 pt-8 border-t border-gray-800 text-center text-sm text-gray-500"><p>&copy; 2026 AnyWin资源管理. All rights reserved.</p></div>
+    </footer>
+    <script>
+        let currentShot = 0;
+        const shots = document.querySelectorAll('.screenshot-slide');
+        const dots = document.querySelectorAll('.dot');
+        function updateShot() {
+            shots.forEach(function(s, i) {
+                s.classList.remove('active');
+                dots[i].classList.remove('opacity-100');
+                dots[i].classList.add('opacity-50', 'bg-white/50');
+            });
+            shots[currentShot].classList.add('active');
+            dots[currentShot].classList.remove('opacity-50', 'bg-white/50');
+            dots[currentShot].classList.add('opacity-100');
+        }
+        function changeScreenshot(direction) {
+            currentShot = (currentShot + direction + shots.length) % shots.length;
+            updateShot();
+        }
+        function goToScreenshot(index) {
+            currentShot = index;
+            updateShot();
+        }
+    </script>
+</body>
+</html>
